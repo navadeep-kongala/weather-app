@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <h1>🌦️ Weather App</h1>
+
+    <!-- Input -->
+    <input type="text" id="city" placeholder="Enter city">
+    <button onclick="getWeather()">Get Weather</button>
+
+    <!-- Weather Data -->
+    <div id="weather"></div>
+
+    <!-- Chart -->
+    <canvas id="chart" width="400" height="200"></canvas>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
